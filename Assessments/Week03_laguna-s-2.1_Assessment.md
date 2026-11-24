@@ -1,0 +1,21 @@
+# Assessment by laguna-s-2.1
+
+# Week 03 Prompting
+- Awarded: 5b out of 5b
+- Commentary: The student delivered a complete and well-structured prompting analysis across all four tasks. Three distinct frameworks (RTF, CRISP, APE) were sourced from frompting.com and used to generate Text-to-SQL predictions. The reports are thorough, with proper experimental setup, metadata, visualizations, and statistical analysis. The images referenced could not be viewed directly (as a text-based model), so judgment is based on the accompanying data files, report text, and the referenced visualization file names, all of which are present and consistent. The analysis shows strong technical reasoning, including a valid two-proportion z-test for statistical significance and a novel Result-Set F1 metric implemented in working code. All deliverables match the task requirements.
+
+## Task 1
+- Awarded: 1b   (max 1b)
+- Commentary: Three prompting frameworks (RTF, CRISP, APE) were chosen from frompting.com/frameworks, none of which is ROSES or zero-shot. Each is defined in a separate prompt file (prompt-rtf.txt, prompt-crisp.txt, prompt-ape.txt) that includes the source URL, an explanation of why the framework was chosen, the stated expectation, and the full formulated prompt structured according to that framework (e.g., Role/Task/Format for RTF; Context/Role/Intent/Style/Parameters for CRISP; Action/Purpose/Expectation for APE). The prompts are designed to generate SQL queries for Task 2. All required outputs (data files with formulated prompts and a report explaining choices and sources) are present and complete.
+
+## Task 2
+- Awarded: 1b   (max 1b)
+- Commentary: The student solved the Text-to-SQL problem using all three prompts, producing three prediction CSV files (Result-rtf.csv, Result-crisp.csv, Result-ape.csv) under modelAnswers/. The report (Task_2_Results.md) documents the experimental setup (agent, model, reasoning effort, dataset size of 155 questions, new session per prompt), includes a prompt identification metadata table, presents a results table with correct count, accuracy, and measured wall-clock time, provides a comparison section, and includes visualizations (task2_accuracy.png, task2_time.png). The report also notes that RTF and CRISP achieved the same accuracy but the files differ in 5 of 155 rows, confirming independent generation. Inference times were measured and reported. All required outputs are present and complete.
+
+## Task 3
+- Awarded: 1b   (max 1b)
+- Commentary: The student proposed Result-Set F1 as an alternative metric, which extends F1 (precision/recall) to SQL result sets using multiset comparison and grants partial credit for near-correct queries. The report (Task_3_Resuts.md) argues why it is applicable, explains that it complements rather than replaces Exact Accuracy, provides the calculation formulas, and presents a results table comparing APE (0.8901), RTF (0.9880), and CRISP (0.9880) Result-Set F1 values alongside Exact Accuracy. A working Python implementation (evaluate_result_f1.py) is provided that builds the SQLite database, loads labels and predictions, executes SQL, and computes macro F1 with proper handling of empty results, invalid SQL, and missing predictions. A visualization (task3_f1_comparison.png) is included. All required outputs are present and complete.
+
+## Task 4
+- Awarded: 2b   (max 2b)
+- Commentary: The student provided a detailed report (Task_4_Results.md) reiterating and analyzing the prompt comparison. It includes an overall results table combining Exact Accuracy, Result-Set F1, correct/incorrect counts, invalid SQL, missing predictions, and measured time; comparison sections for both metrics; and four visualizations (task4_metrics.png, task4_correct_incorrect.png, task4_time.png, task4_pvalues.png). Statistical significance was assessed using a two-proportion z-test: APE vs RTF and APE vs CRISP both yield p ≈ 0.000009 (significant), while RTF vs CRISP yields p = 1.0 (not significant), which is correct given identical proportions. The report considers the prompts, model, and coding agent as factors, including agent step counts and Codex reported time. A final comparison table and conclusion identify RTF as the best overall performer for quality and speed. All required outputs are present and complete.
