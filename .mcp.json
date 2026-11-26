@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai4se-local-server": {
+      "type": "stdio",
+      "command": "${MCP_PYTHON:-.venv/bin/python}",
+      "args": ["Week_08_Dissecting/Assignments/Task_7/mcp_server.py"],
+      "cwd": ".",
+      "tools": ["get_repository_name"]
+    }
+  }
+}
