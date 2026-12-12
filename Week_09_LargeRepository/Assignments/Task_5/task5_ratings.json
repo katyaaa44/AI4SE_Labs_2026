@@ -1,0 +1,92 @@
+{
+  "rating_scale": "0-10",
+  "setups": [
+    {
+      "task": 1,
+      "setup": "basic",
+      "ratings": [
+        {
+          "question_number": 1,
+          "rating": 8        },
+        {
+          "question_number": 2,
+          "rating": 7
+        },
+        {
+          "question_number": 3,
+          "rating": 8
+        },
+        {
+          "question_number": 4,
+          "rating": 9
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "setup": "rude",
+      "ratings": [
+        {
+          "question_number": 1,
+          "rating": 9
+        },
+        {
+          "question_number": 2,
+          "rating": 7
+        },
+        {
+          "question_number": 3,
+          "rating": 8
+        },
+        {
+          "question_number": 4,
+          "rating": 9
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "setup": "agents.md",
+      "ratings": [
+        {
+          "question_number": 1,
+          "rating": 8
+        },
+        {
+          "question_number": 2,
+          "rating": 8
+        },
+        {
+          "question_number": 3,
+          "rating": 8
+        },
+        {
+          "question_number": 4,
+          "rating": 10
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "setup": "agents.md+grep",
+      "ratings": [
+        {
+          "question_number": 1,
+          "rating": 10
+        },
+        {
+          "question_number": 2,
+          "rating": 9
+        },
+        {
+          "question_number": 3,
+          "rating": 9
+        },
+        {
+          "question_number": 4,
+          "rating": 10
+        }
+      ]
+    }
+  ]
+}
