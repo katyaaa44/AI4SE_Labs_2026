@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: cool that the skill has the quality checks; it's great that the skill improved both time and quality (even a bit too much, as you say) for you; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, correct
+
+## Task 2
+- Awarded: 0.5b
+- Commentary: it would be prefereable to account for code units here - use AST-based parsing for e.g. 1 method:1 chunk option, potentially splitting larger methods per lines like you did; since you are using spliting based on lines, it is good that you mitigate possible context-based information loss by partially overlapping the chunks
+
+## Task 3
+- Awarded: 1.5b
+- Commentary: great that you employ an embedding model for this, even if a small one (larger, code-oriented model might be difficult or time-consuming for an assignment like this); nice that you take extra care about metadate when storing the embeddings; but for storage, it would have been better to use a specialized vector database
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that it worked for most cases; great that you analyse and identify causes of the failing tests
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: deterministic relevant code + embedding-based similar code retrieval is definitely more reliable choice than what we tried here; mention of relevant tests is a nice touch (that puts you near TDD - test-driven development); careful that this might bloat the context - you might constrain this to dependency depth or context size (you partially mention this when discussing alternatives to top 5 chunks); and feedback loop nicely concludes it; I appreciate the remarks about better chunking - some basic AST-aware chunking is what would have made the Task 2 solution better
