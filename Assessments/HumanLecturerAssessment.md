@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: deterministic relevant code + embedding-based similar code retrieval is definitely more reliable choice than what we tried here; mention of relevant tests is a nice touch (that puts you near TDD - test-driven development); careful that this might bloat the context - you might constrain this to dependency depth or context size (you partially mention this when discussing alternatives to top 5 chunks); and feedback loop nicely concludes it; I appreciate the remarks about better chunking - some basic AST-aware chunking is what would have made the Task 2 solution better
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 2 - thanks for explicitly discussing the prompts/ vs. skills/ (not) working - I looked up that this may be caused by Copilot version, althought it does not explain why prompts did not work as slash commands - but you did everything right, so good that you found your way around; Why ChatGPT instead of discussing with Codex/Copilot right away? Different model, token saving, more comfortable use? I like your reasoning about not using subagents - thought in your perspective I see maybe space for this in case of tasks/output you do not care about much?
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
