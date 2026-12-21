@@ -123,3 +123,22 @@
 
 ## Task 10 - Bonus: typical LLM workflow
 - Awarded: 1b
+
+# Week 09 Large Repository
+- Awarded: 5b out of 5b
+- Commentary: the rude token spike is surprisingly large in your case; nice that with each additional layer of sophistication, you observed some improvement; you are right that unless maximum quality regardless of cost is sought after, basic prompt is as good as any (at least in this case); the rude mostly helps when your agent jams and refuses to respect some rules or constraints (recently, mine refused to stop trying to access external directories despite repeated instructions not to until I wrote 'F*ck!!!'); the grep search is more commonly utilized to search docs/ or similar subfolders, as well as to discover relevant skills; the experiment's size/relevance is limited, the assignment was trying to be mindful of your tokens, hopefully you will keep these approaches in mind in future
+
+## Task 1 - Basic
+- Awarded: 1b
+
+## Task 2 - Rude
+- Awarded: 1b
+
+## Task 3 - Hierarchic Agents.md
+- Awarded: 1b
+
+## Task 4 - Hierarchic Agents.md + Grep
+- Awarded: 1b
+
+## Task 5 - Comparison
+- Awarded: 1b
